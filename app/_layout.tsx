@@ -12,7 +12,7 @@ export default function RootLayout() {
       }}
     >
       <Stack.Screen name="index" options={{ title: "First Screen" }} />
-      <Stack.Screen name="(tab)" options={{ title: "Tab" }} />
+      <Stack.Screen name="(tab)" options={{ headerShown: false }} />
     </Stack>
   );
 }
